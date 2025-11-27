@@ -2,6 +2,8 @@
 
 - [Central hub gateway device models](https://github.com/XiaoMi/ha_xiaomi_home/wiki/Central-hub-gateway-device-models)
 
+- [Event parameters](https://github.com/XiaoMi/ha_xiaomi_home/wiki/Event-parameters)
+
 - [Features that will not be implemented](https://github.com/XiaoMi/ha_xiaomi_home/wiki/Features-that-will-not-be-implemented)
 
 - [Feed, start cooking, play text and execute text directive](https://github.com/XiaoMi/ha_xiaomi_home/wiki/Feed,-start-cooking,-play-text-and-execute-text-directive)
