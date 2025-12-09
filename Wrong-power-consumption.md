@@ -22,6 +22,7 @@ By contrast:
 | Device Model               | Failure Pattern |
 |----------------------------|-----------------|
 | chuangmi.plug.212a01       | 3               |
+| cuco.plug.cp1md            | 2               |
 | cuco.plug.cp7pd            | 3               |
 | cuco.plug.v3               | 2               |
 | iot.switch.padw2p          | 2               |
