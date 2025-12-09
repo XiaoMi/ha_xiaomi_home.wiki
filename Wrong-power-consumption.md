@@ -38,12 +38,12 @@ If the instantaneous power reported by the device is accurate, you may create a 
 
 Limitation: the counter resets to zero after every Home Assistant restart.
 
-## Why xiaomi_home cannot fall back to the Profile protocol?
+## Why does xiaomi_home not fall back on the Profile protocol?
 
 Since the official release of the MIoT-Spec-V2 protocol in 2021, newly connected devices on Xiaomi IoT platform can no longer opt to use the Profile protocol which is effectively obsolete.
 
 xiaomi_home relies on the publish-subscribe MQTT broker which only pushes MIoT-Spec-V2 messages. The broker is unable to deliver messages that follow the Profile protocol.
 
-## Why Xiaomi does not enforce strict MIoT-Spec-V2 compliance?
+## Why does Xiaomi not enforce strict MIoT-Spec-V2 compliance?
 
 During device certification, Xiaomi IoT platform only verifies that the product works properly inside Mi Home APP. It does not validate whether every function is implemented strictly according to the MIoT-Spec-V2 protocol. Forcing manufacturers to implement all standard details would raise the device integration barrier and discourage them from joining Xiaomi IoT platform. Consequently, this requirement is practically unenforceable.
