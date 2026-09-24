@@ -22,7 +22,7 @@ Mobile phones, smart watches and smart bands contain user sensitive data. xiaomi
 
 ## Setting multiple properties in one command message
 
-MIoT-Spec-V2 protocol allows setting multiple properties in one command message. For example [yeelink.light.bslamp1](http://poc.miot-spec.srv/miot-spec-v2/instance?type=urn:miot-spec-v2:device:light:0000A001:philips-moonlight:2), you can turn on the light, set the brightness to 50% and set the color temperature to 3000K in one command message as follows:
+MIoT-Spec-V2 protocol allows setting multiple properties in one command message. For example [yeelink.light.bslamp1](https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:light:0000A001:philips-moonlight:2), you can turn on the light, set the brightness to 50% and set the color temperature to 3000K in one command message as follows:
 ```json
 {"id":1234,"method":"set_properties","params":[{"did":"2262","piid":1,"siid":2,"value":true},{"did":"2262","piid":2,"siid":2,"value":50},{"did":"2262","piid":4,"siid":2,"value":3000}]}
 ```
