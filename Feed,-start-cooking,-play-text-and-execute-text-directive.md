@@ -44,7 +44,7 @@ Checking the option `xiaomi_home > CONFIGURE > Debug mode for action`, a Text en
 ## Solution
 
 ### Feed
-For example, [xiaomi.feeder.pi2001](http://poc.miot-spec.srv/miot-spec-v2/instance?type=urn:miot-spec-v2:device:pet-feeder:0000A06C:xiaomi-pi2001:3) siid=2 aiid=1 is "Pet Food Out" action. Its "in" field is [**8**], meaning that **piid=8** "Feeding Measure" property in siid=2 service is the only input parameter of this action. The value of this property is the amount of food to be fed. It is an integer value in the range of 0 to 150. So the input can be [50].
+For example, [xiaomi.feeder.pi2001](https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:pet-feeder:0000A06C:xiaomi-pi2001:3) siid=2 aiid=1 is "Pet Food Out" action. Its "in" field is [**8**], meaning that **piid=8** "Feeding Measure" property in siid=2 service is the only input parameter of this action. The value of this property is the amount of food to be fed. It is an integer value in the range of 0 to 150. So the input can be [50].
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d0f1181c-f472-4b8b-aef1-84d75cc7b61b" alt="Text entity for feeding">
@@ -53,7 +53,7 @@ For example, [xiaomi.feeder.pi2001](http://poc.miot-spec.srv/miot-spec-v2/instan
 </div>
 
 ### Start cooking
-For example, [xiaomi.health_pot.p1v2](http://poc.miot-spec.srv/miot-spec-v2/instance?type=urn:miot-spec-v2:device:health-pot:0000A051:xiaomi-p1v2:1) siid=2 aiid=1 is "Start Cook" action. Its "in" field is [**3**], meaning that **piid=3** "Mode" property in siid=2 service is the only input parameter of this action. The value of this property is the cooking mode. It is an integer value restricted to a value list. The input can be [4], specifying the cooking mode as "Green Tea".
+For example, [xiaomi.health_pot.p1v2](https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:health-pot:0000A051:xiaomi-p1v2:1) siid=2 aiid=1 is "Start Cook" action. Its "in" field is [**3**], meaning that **piid=3** "Mode" property in siid=2 service is the only input parameter of this action. The value of this property is the cooking mode. It is an integer value restricted to a value list. The input can be [4], specifying the cooking mode as "Green Tea".
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/74b990e1-ecb7-4d0e-b2f2-3ce97def93c1" alt="Text entity for cooking">
@@ -62,7 +62,7 @@ For example, [xiaomi.health_pot.p1v2](http://poc.miot-spec.srv/miot-spec-v2/inst
 </div>
 
 ### Play text
-For example, [xiaomi.wifispeaker.l05b](http://poc.miot-spec.srv/miot-spec-v2/instance?type=urn:miot-spec-v2:device:speaker:0000A015:xiaomi-l05b:1) siid=5 aiid=3 is "Play Text" action. Its "in" field is [**1**], meaning that **piid=1** "Text Content" property in siid=5 service is the only input parameter of this action. The value of this property is the text content to be played. It is a string value. The input can be ["Hello world!"].
+For example, [xiaomi.wifispeaker.l05b](https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:speaker:0000A015:xiaomi-l05b:1) siid=5 aiid=3 is "Play Text" action. Its "in" field is [**1**], meaning that **piid=1** "Text Content" property in siid=5 service is the only input parameter of this action. The value of this property is the text content to be played. It is a string value. The input can be ["Hello world!"].
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/ae158ebe-2102-490b-a5df-809db958d5f8" alt="Text entity for playing">
@@ -71,7 +71,7 @@ For example, [xiaomi.wifispeaker.l05b](http://poc.miot-spec.srv/miot-spec-v2/ins
 </div>
 
 ### Execute text directive
-For example, [xiaomi.wifispeaker.l05b](http://poc.miot-spec.srv/miot-spec-v2/instance?type=urn:miot-spec-v2:device:speaker:0000A015:xiaomi-l05b:1) siid=5 aiid=4 is "Execute Text Directive" action. Its "in" field is [**1**,**2**], meaning that **piid=1** "Text Content" property in siid=5 service is the first input parameter of the action and **piid=2** "Silent Execution" property in siid=5 service is the second input parameter of the action. siid=5 piid=1 property is a string value. siid=5 piid=2 property is a bool value. So the input can be ["Turn on the light",true].
+For example, [xiaomi.wifispeaker.l05b](https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:speaker:0000A015:xiaomi-l05b:1) siid=5 aiid=4 is "Execute Text Directive" action. Its "in" field is [**1**,**2**], meaning that **piid=1** "Text Content" property in siid=5 service is the first input parameter of the action and **piid=2** "Silent Execution" property in siid=5 service is the second input parameter of the action. siid=5 piid=1 property is a string value. siid=5 piid=2 property is a bool value. So the input can be ["Turn on the light",true].
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/53f47978-ac1a-4cf5-ab83-d7175d712af0" alt="Text entity for executing">
