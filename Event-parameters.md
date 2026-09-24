@@ -25,7 +25,7 @@ Meanwhile in xiaomi_home, the Event entity "Lock Lock Event" whose entity_id is 
 
 ## Wireless Switch Sensor
 
-For example, [xiaomi.remote.mcn002](http://poc.miot-spec.srv/miot-spec-v2/instance?type=urn:miot-spec-v2:device:remote-control:0000A021:xiaomi-mcn002:1:0000D057) siid=2 eiid=1013 is an event instance named "Double Click". Its "arguments" field is [2], meaning that piid=2 "Button Type" property in siid=2 service is the only one parameter of this event. This parameter's value should be 0, 1 or 2, for the corresponding property has a value-list to indicate the button type that is "Left Button", "Right Button" or "Left and Right Button".
+For example, [xiaomi.remote.mcn002](https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:remote-control:0000A021:xiaomi-mcn002:1:0000D057) siid=2 eiid=1013 is an event instance named "Double Click". Its "arguments" field is [2], meaning that piid=2 "Button Type" property in siid=2 service is the only one parameter of this event. This parameter's value should be 0, 1 or 2, for the corresponding property has a value-list to indicate the button type that is "Left Button", "Right Button" or "Left and Right Button".
 
 When the device's left button is double clicked triggering an event, it will report an `event_occured` message like this:
 ```json
@@ -76,7 +76,7 @@ conditions:
 
 ## Display the event parameter in the Sensor entity
 
-For example, [xiaomi.waterpuri.s1200g](http://poc.miot-spec.srv/miot-spec-v2/instance?type=urn:miot-spec-v2:device:water-purifier:0000A013:xiaomi-s1200g:1:0000D05A) reports siid=8 eiid=1 "Water Production Completed" event when the water production is completed. This event contains piid=2 "Pure Water Output" property as the event parameter. The Event entity does not display the parameters in the entity history. Here is the method to extract the event parameter and display it in a Sensor entity.
+For example, [xiaomi.waterpuri.s1200g](https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:water-purifier:0000A013:xiaomi-s1200g:1:0000D05A) reports siid=8 eiid=1 "Water Production Completed" event when the water production is completed. This event contains piid=2 "Pure Water Output" property as the event parameter. The Event entity does not display the parameters in the entity history. Here is the method to extract the event parameter and display it in a Sensor entity.
 
 1. Add the following code in configuration.yaml. input_text is used to store the event parameter which is displayed in template sensor.
 
